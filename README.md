@@ -10,12 +10,6 @@
 
 <br/>
 
----
-
-## video link: https://drive.google.com/file/d/1srZCbnnFAoKcBqTeBgzTePFUaVovoi8_/view?usp=sharing
-
----
-
 > *"Probability doesn't predict one student — it tells you what to expect from many."*
 
 </div>
@@ -361,6 +355,11 @@ MIT License — Free to use, modify, and distribute with attribution.
 **🛠️ Skills:** Python · Pandas · Probability · Data Visualization · Jupyter Notebook
 
 </div>
+
+
+---
+
+## video link: https://drive.google.com/file/d/1srZCbnnFAoKcBqTeBgzTePFUaVovoi8_/view?usp=sharing
 
 ---
 
