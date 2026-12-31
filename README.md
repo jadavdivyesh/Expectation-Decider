@@ -10,6 +10,12 @@
 
 <br/>
 
+---
+
+## video link: https://drive.google.com/file/d/1srZCbnnFAoKcBqTeBgzTePFUaVovoi8_/view?usp=sharing
+
+---
+
 > *"Probability doesn't predict one student — it tells you what to expect from many."*
 
 </div>
